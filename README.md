@@ -1,41 +1,18 @@
-# EDA Lab
+# Sentaurus TCAD 65nm NMOS Characterization — `25EC01004`
 
-This repository contains the work completed for the **Electronics and Communication Engineering (ECE) — EDA Lab**.
+## Overview
+Device simulation, parameter extraction, and electrical characterization of a 65nm NMOS transistor using Synopsys Sentaurus TCAD and Python (`numpy`, `pandas`, `matplotlib`).
 
+## Repository Structure
+* `data/`: TCAD simulation exports ($I_D$–$V_{DS}$ and $I_D$–$V_{GS}$ sweeps across device parameters)
+* `py_scripts/`: Python scripts for waveform parsing, bias filtering, and extracting $V_{th,\text{lin}}$, $V_{th,\text{cc}}$, subthreshold swing ($SS$), $I_{\text{on}}$, and $I_{\text{off}}$
+* `py_graphs/`: Generated $I_D$–$V_{DS}$, $I_D$–$V_{GS}$, and parameter sensitivity plots
+* `photos/`: Synopsys Sentaurus Visual device structure, doping, and mesh screenshots
+* `Q1_to_Q10_text_report/`: Written analysis and answers for Questions 1–10
 
-## Contents
+## How to Run
+Install the required Python packages (`pip install numpy pandas matplotlib`) and run any analysis script from the repository root:
 
-### 25EC01004
-
-Contains the first EDA laboratory work, including:
-
-* Diode I–V characteristics
-* MOSFET I–V characteristics
-* Python analysis scripts
-* Experimental/electrical data
-* Graphs and plots
-* Bonus question work
-
-### Sentaurus_TCAD
-
-Contains semiconductor device simulations and analysis performed using **Synopsys Sentaurus TCAD**, including:
-
-* Device structure and doping analysis
-* Cutline analysis
-* Electric field and mobility analysis
-* Threshold-voltage extraction
-* Subthreshold-slope analysis
-* Output characteristics
-* Breakdown-voltage analysis
-* High-field saturation analysis
-* Parameter variations such as oxide thickness and fixed charge
-* Python scripts for plotting and analysis
-
-## Tools Used
-
-* Python
-* NumPy
-* Pandas
-* Matplotlib
-* Synopsys Sentaurus TCAD
-* Git / GitHub
+```bash
+python py_scripts/<script_name>.py
+```
