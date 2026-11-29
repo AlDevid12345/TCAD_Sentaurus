@@ -5,7 +5,7 @@ This repository contains the work completed for the **Electronics and Communicat
 
 ## Contents
 
-### Lab1
+### 25EC01004
 
 Contains the first EDA laboratory work, including:
 
